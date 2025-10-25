@@ -1,0 +1,83 @@
+/* Date Suggestions Panel Styles */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap');
+
+.date-suggestions {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin: 20px 0;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.date-suggestions__header {
+    color: #333;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.date-suggestions__list {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.date-suggestion-card {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.date-suggestion-card:hover {
+    background: #f0f4f8;
+    border-color: #1a73e8;
+    transform: translateY(-2px);
+}
+
+.date-suggestion-card.selected {
+    background: #e8f0fe;
+    border-color: #1a73e8;
+}
+
+.date-suggestion-card__date {
+    color: #1a73e8;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.date-suggestion-card__slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.date-suggestion-card__slot {
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    color: #495057;
+    font-size: 0.9rem;
+    padding: 2px 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .date-suggestions {
+        margin: 15px 0;
+        padding: 15px;
+    }
+
+    .date-suggestions__list {
+        grid-template-columns: 1fr;
+    }
+
+    .date-suggestion-card {
+        padding: 12px;
+    }
+}
